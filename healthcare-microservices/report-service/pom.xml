@@ -5,6 +5,9 @@
     <artifactId>report-service</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
+    <properties>
+        <sonar.organization>njitech</sonar.organization>
+    </properties>
 
     <properties>
         <java.version>17</java.version>
