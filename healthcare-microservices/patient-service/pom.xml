@@ -9,8 +9,6 @@
     <name>patient-service</name>
     <properties>
         <sonar.organization>njitech</sonar.organization>
-    </properties>
-    <properties>
         <java.version>17</java.version>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
